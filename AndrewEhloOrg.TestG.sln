@@ -1,0 +1,85 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.2.32630.192
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{0D383DDB-E482-45AB-953B-1B9519958634}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AndrewEhloOrg.TestG.Web", "src\AndrewEhloOrg.TestG.Web\AndrewEhloOrg.TestG.Web.csproj", "{F9626657-6D5F-4D9C-B179-5A0C88A24E76}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AndrewEhloOrg.TestG.Data", "src\AndrewEhloOrg.TestG.Data\AndrewEhloOrg.TestG.Data.csproj", "{1E512D58-1F89-4283-B4A4-CCB8DAB9B2D6}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AndrewEhloOrg.TestG.Core", "src\AndrewEhloOrg.TestG.Core\AndrewEhloOrg.TestG.Core.csproj", "{6A0DB924-2924-4942-99ED-8B5472EDD6AD}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AndrewEhloOrg.TestG.Data.MySql", "src\AndrewEhloOrg.TestG.Data.MySql\AndrewEhloOrg.TestG.Data.MySql.csproj", "{89E6A378-C5F6-4063-9188-53A6C2A024C1}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AndrewEhloOrg.TestG.Data.PostgreSql", "src\AndrewEhloOrg.TestG.Data.PostgreSql\AndrewEhloOrg.TestG.Data.PostgreSql.csproj", "{67891888-85BA-4E6B-BE74-D89A66FA6BAD}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AndrewEhloOrg.TestG.Data.SqlServer", "src\AndrewEhloOrg.TestG.Data.SqlServer\AndrewEhloOrg.TestG.Data.SqlServer.csproj", "{D2142839-A94F-4C65-AAB6-9EE184CD21D3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{9D1CFBB1-1990-46F6-8A78-0B963955D078}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AndrewEhloOrg.TestG.Tests", "tests\AndrewEhloOrg.TestG.Tests\AndrewEhloOrg.TestG.Tests.csproj", "{602BE0B6-3C2E-466F-968C-665191E12FFF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{7D594F8C-1687-41DA-AAEC-35FF8462253E}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+		.gitignore = .gitignore
+		Directory.Build.props = Directory.Build.props
+		LICENSE = LICENSE
+		module.ignore = module.ignore
+		README.md = README.md
+		AndrewEhloOrg.TestG.sln.DotSettings = AndrewEhloOrg.TestG.sln.DotSettings
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F9626657-6D5F-4D9C-B179-5A0C88A24E76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9626657-6D5F-4D9C-B179-5A0C88A24E76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9626657-6D5F-4D9C-B179-5A0C88A24E76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9626657-6D5F-4D9C-B179-5A0C88A24E76}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1E512D58-1F89-4283-B4A4-CCB8DAB9B2D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E512D58-1F89-4283-B4A4-CCB8DAB9B2D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E512D58-1F89-4283-B4A4-CCB8DAB9B2D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E512D58-1F89-4283-B4A4-CCB8DAB9B2D6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6A0DB924-2924-4942-99ED-8B5472EDD6AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A0DB924-2924-4942-99ED-8B5472EDD6AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A0DB924-2924-4942-99ED-8B5472EDD6AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A0DB924-2924-4942-99ED-8B5472EDD6AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{89E6A378-C5F6-4063-9188-53A6C2A024C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89E6A378-C5F6-4063-9188-53A6C2A024C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89E6A378-C5F6-4063-9188-53A6C2A024C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89E6A378-C5F6-4063-9188-53A6C2A024C1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{67891888-85BA-4E6B-BE74-D89A66FA6BAD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{67891888-85BA-4E6B-BE74-D89A66FA6BAD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{67891888-85BA-4E6B-BE74-D89A66FA6BAD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{67891888-85BA-4E6B-BE74-D89A66FA6BAD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D2142839-A94F-4C65-AAB6-9EE184CD21D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2142839-A94F-4C65-AAB6-9EE184CD21D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2142839-A94F-4C65-AAB6-9EE184CD21D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2142839-A94F-4C65-AAB6-9EE184CD21D3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{602BE0B6-3C2E-466F-968C-665191E12FFF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{602BE0B6-3C2E-466F-968C-665191E12FFF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{602BE0B6-3C2E-466F-968C-665191E12FFF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{602BE0B6-3C2E-466F-968C-665191E12FFF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F9626657-6D5F-4D9C-B179-5A0C88A24E76} = {0D383DDB-E482-45AB-953B-1B9519958634}
+		{1E512D58-1F89-4283-B4A4-CCB8DAB9B2D6} = {0D383DDB-E482-45AB-953B-1B9519958634}
+		{6A0DB924-2924-4942-99ED-8B5472EDD6AD} = {0D383DDB-E482-45AB-953B-1B9519958634}
+		{89E6A378-C5F6-4063-9188-53A6C2A024C1} = {0D383DDB-E482-45AB-953B-1B9519958634}
+		{67891888-85BA-4E6B-BE74-D89A66FA6BAD} = {0D383DDB-E482-45AB-953B-1B9519958634}
+		{D2142839-A94F-4C65-AAB6-9EE184CD21D3} = {0D383DDB-E482-45AB-953B-1B9519958634}
+		{602BE0B6-3C2E-466F-968C-665191E12FFF} = {9D1CFBB1-1990-46F6-8A78-0B963955D078}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1FBBAFF6-399F-4335-B9C8-26629214797C}
+	EndGlobalSection
+EndGlobal

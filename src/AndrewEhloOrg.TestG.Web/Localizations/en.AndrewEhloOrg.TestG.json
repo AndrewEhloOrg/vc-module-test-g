@@ -1,0 +1,24 @@
+{
+  "TestG": {
+    "blades": {
+      "hello-world": {
+        "title": "Hello world blade"
+      }
+    }
+  },
+  "permissions": {
+    "test-g:access": "Open TestG menu",
+    "test-g:create": "Create TestG related data",
+    "test-g:read": "View TestG related data",
+    "test-g:update": "Update TestG related data",
+    "test-g:delete": "Delete TestG related data"
+  },
+  "settings": {
+    "TestG": {
+      "Enabled": {
+        "title": "TestG Enabled",
+        "description": "TestG Enabled setting"
+      }
+    }
+  }
+}
